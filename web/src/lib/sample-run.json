@@ -1,0 +1,85 @@
+{
+  "measured": "2026-12-24",
+  "how": "scripts/sample_run.py: the 16 sample documents through /extract/sample (template path, Claude off), then /check",
+  "documents": 16,
+  "by_path": {
+    "templates": 14,
+    "labels": 1,
+    "none": 1
+  },
+  "fields_expected": 205,
+  "fields_found": 199,
+  "fields_auto": 190,
+  "fields_review": 15,
+  "read_ms": 153,
+  "review_by_doc": {
+    "inv-24823": {
+      "path": "labels",
+      "fields": 9
+    },
+    "pod-24829": {
+      "path": "none",
+      "fields": 6
+    }
+  },
+  "loads": [
+    {
+      "load": "ATL-24811",
+      "verdict": "ready",
+      "verdict_text": "Ready to pay $2,060.00",
+      "fails": [],
+      "warns": [],
+      "passes": 8
+    },
+    {
+      "load": "ATL-24817",
+      "verdict": "hold",
+      "verdict_text": "Hold payment: 1 problem",
+      "fails": [
+        {
+          "title": "$175.00 over the agreed rate",
+          "detail": "Billed $1,765.00 against an agreed $1,590.00. The difference: detention $175.00, which the rate confirmation allows only with an approval number on the invoice, and there isn't one."
+        }
+      ],
+      "warns": [],
+      "passes": 7
+    },
+    {
+      "load": "ATL-24823",
+      "verdict": "hold",
+      "verdict_text": "Hold payment: 1 problem, 9 fields to check",
+      "fails": [
+        {
+          "title": "2 pallets short",
+          "detail": "22 received of 24 shipped (the POD notes: \"2 pallets short. Seal intact on arrival.\"). File an OS&D claim with the carrier, or agree a deduction, before paying."
+        }
+      ],
+      "warns": [],
+      "passes": 7
+    },
+    {
+      "load": "ATL-24829",
+      "verdict": "review",
+      "verdict_text": "Check first: 3 warnings",
+      "fails": [],
+      "warns": [
+        {
+          "title": "Missing: proof of delivery",
+          "detail": "Don't pay the carrier until the signed proof of delivery and the invoice are both in."
+        },
+        {
+          "title": "The carrier invoice says ATL-24892",
+          "detail": "The rate confirmation is ATL-24829. Matched on the carrier because the numbers are one keystroke apart. Ask for a corrected carrier invoice so it files under the right load."
+        },
+        {
+          "title": "Payable to Pinecone Ledger Factoring, not the carrier",
+          "detail": "Confirm you have Pinecone Ledger Factoring's notice of assignment for Okefen Haulers before paying, so the money goes to the right party."
+        }
+      ],
+      "passes": 3
+    }
+  ],
+  "unmatched": [
+    "pod-24829"
+  ]
+}

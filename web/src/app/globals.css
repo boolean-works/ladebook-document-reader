@@ -1,0 +1,141 @@
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@import "../themes/ladebook/theme.css";
+
+/* Kraft-paper page, ink-blue type. Reshaped tokens everywhere else. */
+[data-rs-theme~="ladebook"][data-rs-color-mode="light"] {
+  --rs-color-background-page: #f6f2e9;
+  --rs-color-background-page-faded: #efe9dc;
+  /* The generated value reached 4.26:1 on faded fills; this clears 4.5:1 on every background used. */
+  --rs-color-foreground-neutral-faded: #655f56;
+}
+.field-list > li + li {
+  border-top: 1px solid var(--rs-color-border-neutral-faded);
+}
+.nav-strip {
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin-inline: calc(var(--rs-unit-x2) * -1);
+  padding-inline: var(--rs-unit-x2);
+}
+@media (min-width: 900px) {
+  .nav-strip {
+    margin-inline: 0;
+    padding-inline: 0;
+  }
+}
+html {
+  scroll-padding-top: 5rem;
+}
+body {
+  background-color: var(--rs-color-background-page);
+}
+.skip-link {
+  position: absolute;
+  inset-inline-start: 1rem;
+  top: -4rem;
+  z-index: 50;
+  padding: 0.75rem 1rem;
+  border-radius: var(--rs-radius-medium);
+  background: var(--rs-color-background-primary);
+  color: var(--rs-color-on-background-primary);
+  font-weight: 600;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Values read off a document are shown in a typewriter face, like the paperwork they came from. */
+.value {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+/* The document viewer: a page image with the field boxes drawn over it. */
+.stage {
+  position: relative;
+  width: 100%;
+  background: #fff;
+  box-shadow: var(--rs-shadow-raised);
+  border-radius: var(--rs-radius-small);
+  overflow: hidden;
+}
+.stage canvas,
+.stage img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.box {
+  position: absolute;
+  border-radius: 2px;
+  pointer-events: none;
+  outline: 1.5px solid color-mix(in oklch, var(--rs-color-border-primary) 55%, transparent);
+  background: color-mix(in oklch, var(--rs-color-background-primary) 7%, transparent);
+  transition: background-color var(--rs-duration-fast) var(--rs-easing-standard);
+}
+.box[data-status="needs_review"] {
+  outline-color: var(--rs-color-border-warning);
+  background: color-mix(in oklch, var(--rs-color-background-warning) 14%, transparent);
+}
+.box[data-active="true"] {
+  outline: 3px solid var(--rs-color-border-primary);
+  background: color-mix(in oklch, var(--rs-color-background-primary) 18%, transparent);
+  box-shadow: 0 0 0 9999px color-mix(in oklch, black 7%, transparent);
+  z-index: 2;
+}
+@media (prefers-reduced-motion: reduce) {
+  .box {
+    transition: none;
+  }
+}
+
+/* Confidence meter beside each field. */
+.meter {
+  inline-size: 3.5rem;
+  block-size: 0.375rem;
+  border-radius: 999px;
+  background: var(--rs-color-background-neutral-faded);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.meter > span {
+  display: block;
+  block-size: 100%;
+  background: var(--rs-color-background-positive);
+}
+.meter[data-low="true"] > span {
+  background: var(--rs-color-background-warning);
+}
+
+.grid-min > * {
+  min-width: 0;
+}
+.scroll-x {
+  position: relative;
+  overflow-x: auto;
+}
+
+/* "Show on the page" links under a finding: chips, so the 44px tap area is visible. */
+.ref-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 0.75rem;
+  border: 1px solid var(--rs-color-border-primary-faded);
+  border-radius: var(--rs-radius-medium);
+  background: var(--rs-color-background-elevation-base);
+  color: var(--rs-color-foreground-primary);
+  font-size: var(--rs-font-size-body-2);
+  font-weight: 500;
+  text-decoration: none;
+}
+.ref-chip:hover {
+  background: var(--rs-color-background-primary-faded);
+}
+.ref-chip:focus-visible {
+  outline: 2px solid var(--rs-color-border-primary);
+  outline-offset: 2px;
+}

@@ -1,0 +1,9 @@
+tests
+samples/generate.py
+samples/cast.py
+.venv
+.pytest_cache
+.ruff_cache
+__pycache__
+scripts
+.env*

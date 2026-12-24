@@ -1,0 +1,35 @@
+[project]
+name = "ladebook-api"
+version = "0.1.0"
+description = "Ladebook: reads freight paperwork into checked data, with a confidence score and a page location for every field."
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.120",
+  "pydantic>=2.11",
+  "python-multipart>=0.0.20",
+  "pdfminer.six>=20250506",
+  "anthropic>=1.0",
+  "google-auth>=2.40",
+  "httpx>=0.28",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4",
+    "ruff>=0.13",
+    "httpx>=0.28",
+    "reportlab>=4.4",
+    "pillow>=11.0",
+    "uvicorn>=0.58.0",
+]
+
+[tool.ruff]
+line-length = 130
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

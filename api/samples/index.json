@@ -1,0 +1,117 @@
+{
+ "broker": "Sweetgum Freight Brokerage",
+ "documents": [
+  {
+   "id": "rc-24811",
+   "file": "rc-24811.pdf",
+   "type": "rate_confirmation",
+   "load": "ATL-24811",
+   "media": "pdf"
+  },
+  {
+   "id": "bol-24811",
+   "file": "bol-24811.pdf",
+   "type": "bill_of_lading",
+   "load": "ATL-24811",
+   "media": "pdf"
+  },
+  {
+   "id": "pod-24811",
+   "file": "pod-24811.pdf",
+   "type": "proof_of_delivery",
+   "load": "ATL-24811",
+   "media": "pdf"
+  },
+  {
+   "id": "inv-24811",
+   "file": "inv-24811.pdf",
+   "type": "carrier_invoice",
+   "load": "ATL-24811",
+   "media": "pdf"
+  },
+  {
+   "id": "rc-24817",
+   "file": "rc-24817.pdf",
+   "type": "rate_confirmation",
+   "load": "ATL-24817",
+   "media": "pdf"
+  },
+  {
+   "id": "bol-24817",
+   "file": "bol-24817.pdf",
+   "type": "bill_of_lading",
+   "load": "ATL-24817",
+   "media": "pdf"
+  },
+  {
+   "id": "pod-24817",
+   "file": "pod-24817.pdf",
+   "type": "proof_of_delivery",
+   "load": "ATL-24817",
+   "media": "pdf"
+  },
+  {
+   "id": "inv-24817",
+   "file": "inv-24817.pdf",
+   "type": "carrier_invoice",
+   "load": "ATL-24817",
+   "media": "pdf"
+  },
+  {
+   "id": "rc-24823",
+   "file": "rc-24823.pdf",
+   "type": "rate_confirmation",
+   "load": "ATL-24823",
+   "media": "pdf"
+  },
+  {
+   "id": "bol-24823",
+   "file": "bol-24823.pdf",
+   "type": "bill_of_lading",
+   "load": "ATL-24823",
+   "media": "pdf"
+  },
+  {
+   "id": "pod-24823",
+   "file": "pod-24823.pdf",
+   "type": "proof_of_delivery",
+   "load": "ATL-24823",
+   "media": "pdf"
+  },
+  {
+   "id": "inv-24823",
+   "file": "inv-24823.pdf",
+   "type": "carrier_invoice",
+   "load": "ATL-24823",
+   "media": "pdf"
+  },
+  {
+   "id": "rc-24829",
+   "file": "rc-24829.pdf",
+   "type": "rate_confirmation",
+   "load": "ATL-24829",
+   "media": "pdf"
+  },
+  {
+   "id": "bol-24829",
+   "file": "bol-24829.pdf",
+   "type": "bill_of_lading",
+   "load": "ATL-24829",
+   "media": "pdf"
+  },
+  {
+   "id": "pod-24829",
+   "file": "pod-24829.jpg",
+   "type": "proof_of_delivery",
+   "load": "ATL-24829",
+   "media": "image"
+  },
+  {
+   "id": "inv-24829",
+   "file": "inv-24829.pdf",
+   "type": "carrier_invoice",
+   "load": "ATL-24829",
+   "media": "pdf"
+  }
+ ]
+}

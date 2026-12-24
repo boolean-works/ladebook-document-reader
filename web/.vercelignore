@@ -1,0 +1,6 @@
+screenshots
+tests
+test-results
+playwright-report
+scripts
+.env*

@@ -1,0 +1,1394 @@
+{
+  "color": {
+    "backgroundPrimary": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.4313355716332551,
+        "c": 0.12124846636801723,
+        "h": 256.7664576858007
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.46775948538670153,
+        "c": 0.09699877309441379,
+        "h": 256.7664576858007
+      },
+      "hex": "#1d4f91",
+      "hexDark": "#345b90"
+    },
+    "backgroundPrimaryFaded": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.98,
+        "c": 0.02,
+        "h": 256.7664576858007
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.24,
+        "c": 0.009897833989225897,
+        "h": 256.7664576858007
+      },
+      "hex": "#f0f9ff",
+      "hexDark": "#1c1f24"
+    },
+    "backgroundPrimaryHighlighted": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.4882020144699296,
+        "c": 0.12124846636801723,
+        "h": 256.7664576858007
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.5209835368480313,
+        "c": 0.09699877309441379,
+        "h": 256.7664576858007
+      },
+      "hex": "#2e60a3",
+      "hexDark": "#436aa0"
+    },
+    "backgroundPrimaryHighlightedFaded": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.4313355716332551,
+        "c": 0.12124846636801723,
+        "h": 256.7664576858007,
+        "alpha": 0.06
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.46775948538670153,
+        "c": 0.09699877309441379,
+        "h": 256.7664576858007,
+        "alpha": 0.08
+      },
+      "hex": "#1d4f910f",
+      "hexDark": "#345b9014"
+    },
+    "borderPrimary": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.3913355716332551,
+        "c": 0.12124846636801723,
+        "h": 256.7664576858007
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.5677594853867015,
+        "c": 0.09699877309441379,
+        "h": 256.7664576858007
+      },
+      "hex": "#104484",
+      "hexDark": "#5078af"
+    },
+    "borderPrimaryFaded": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.94,
+        "c": 0.02,
+        "h": 256.7664576858007
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.3,
+        "c": 0.009897833989225897,
+        "h": 256.7664576858007
+      },
+      "hex": "#e3ecf9",
+      "hexDark": "#2b2e33"
+    },
+    "foregroundPrimary": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.52,
+        "c": 0.12124846636801723,
+        "h": 256.7664576858007
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.75,
+        "c": 0.10306119641281464,
+        "h": 256.7664576858007
+      },
+      "hex": "#3769ad",
+      "hexDark": "#83b0ef"
+    },
+    "backgroundCritical": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.5012820851605182,
+        "c": 0.17831790198194247,
+        "h": 28.7047212514707
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.5010712765879024,
+        "c": 0.142654321585554,
+        "h": 28.7047212514707
+      },
+      "hex": "#b3261e",
+      "hexDark": "#a53b31"
+    },
+    "backgroundCriticalFaded": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.98,
+        "c": 0.02,
+        "h": 28.7047212514707
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.24,
+        "c": 0.014556563427097345,
+        "h": 28.7047212514707
+      },
+      "hex": "#fff4f1",
+      "hexDark": "#261d1b"
+    },
+    "backgroundCriticalHighlighted": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.5511538766444664,
+        "c": 0.17831790198194247,
+        "h": 28.7047212514707
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.5509641489291122,
+        "c": 0.142654321585554,
+        "h": 28.7047212514707
+      },
+      "hex": "#c4392e",
+      "hexDark": "#b64a3f"
+    },
+    "backgroundCriticalHighlightedFaded": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.5012820851605182,
+        "c": 0.17831790198194247,
+        "h": 28.7047212514707,
+        "alpha": 0.06
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.5010712765879024,
+        "c": 0.142654321585554,
+        "h": 28.7047212514707,
+        "alpha": 0.08
+      },
+      "hex": "#b3261e0f",
+      "hexDark": "#a53b3114"
+    },
+    "borderCritical": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.4612820851605182,
+        "c": 0.17831790198194247,
+        "h": 28.7047212514707
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.6010712765879024,
+        "c": 0.142654321585554,
+        "h": 28.7047212514707
+      },
+      "hex": "#a5130f",
+      "hexDark": "#c75a4d"
+    },
+    "borderCriticalFaded": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.94,
+        "c": 0.02,
+        "h": 28.7047212514707
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.3,
+        "c": 0.014556563427097345,
+        "h": 28.7047212514707
+      },
+      "hex": "#f8e7e4",
+      "hexDark": "#352b2a"
+    },
+    "foregroundCritical": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.52,
+        "c": 0.17831790198194247,
+        "h": 28.7047212514707
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.75,
+        "c": 0.1515702166846511,
+        "h": 28.7047212514707
+      },
+      "hex": "#ba2d24",
+      "hexDark": "#ff8575"
+    },
+    "backgroundWarning": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.5909036832872115,
+        "c": 0.13245235974774713,
+        "h": 65.11682024350236
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.5507098627373531,
+        "c": 0.10596188779819771,
+        "h": 65.11682024350236
+      },
+      "hex": "#b26a00",
+      "hexDark": "#9c6324"
+    },
+    "backgroundWarningFaded": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.98,
+        "c": 0.026490471949549427,
+        "h": 65.11682024350236
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.24,
+        "c": 0.010812437530428336,
+        "h": 65.11682024350236
+      },
+      "hex": "#fff5e6",
+      "hexDark": "#231e1a"
+    },
+    "backgroundWarningHighlighted": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.5318133149584904,
+        "c": 0.13245235974774713,
+        "h": 65.11682024350236
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.5956388764636178,
+        "c": 0.10596188779819771,
+        "h": 65.11682024350236
+      },
+      "hex": "#9f5800",
+      "hexDark": "#aa7133"
+    },
+    "backgroundWarningHighlightedFaded": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.5909036832872115,
+        "c": 0.13245235974774713,
+        "h": 65.11682024350236,
+        "alpha": 0.06
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.5507098627373531,
+        "c": 0.10596188779819771,
+        "h": 65.11682024350236,
+        "alpha": 0.08
+      },
+      "hex": "#b26a000f",
+      "hexDark": "#9c632414"
+    },
+    "borderWarning": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.5509036832872115,
+        "c": 0.13245235974774713,
+        "h": 65.11682024350236
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.6507098627373531,
+        "c": 0.10596188779819771,
+        "h": 65.11682024350236
+      },
+      "hex": "#a55e00",
+      "hexDark": "#bc8144"
+    },
+    "borderWarningFaded": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.94,
+        "c": 0.026490471949549427,
+        "h": 65.11682024350236
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.3,
+        "c": 0.010812437530428336,
+        "h": 65.11682024350236
+      },
+      "hex": "#f8e8d9",
+      "hexDark": "#322d28"
+    },
+    "foregroundWarning": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.52,
+        "c": 0.13245235974774713,
+        "h": 65.11682024350236
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.75,
+        "c": 0.11258450578558506,
+        "h": 65.11682024350236
+      },
+      "hex": "#9b5500",
+      "hexDark": "#df9f5d"
+    },
+    "backgroundPositive": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.5154384649493567,
+        "c": 0.11019916861754304,
+        "h": 156.80024218490064
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.5057829908610147,
+        "c": 0.08815933489403444,
+        "h": 156.80024218490064
+      },
+      "hex": "#1f7a4d",
+      "hexDark": "#337450"
+    },
+    "backgroundPositiveFaded": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.98,
+        "c": 0.02,
+        "h": 156.80024218490064
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.24,
+        "c": 0.008995850499391268,
+        "h": 156.80024218490064
+      },
+      "hex": "#eefdf3",
+      "hexDark": "#1c211e"
+    },
+    "backgroundPositiveHighlighted": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.5638946184544211,
+        "c": 0.11019916861754304,
+        "h": 156.80024218490064
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.5552046917749133,
+        "c": 0.08815933489403444,
+        "h": 156.80024218490064
+      },
+      "hex": "#31895b",
+      "hexDark": "#42835e"
+    },
+    "backgroundPositiveHighlightedFaded": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.5154384649493567,
+        "c": 0.11019916861754304,
+        "h": 156.80024218490064,
+        "alpha": 0.06
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.5057829908610147,
+        "c": 0.08815933489403444,
+        "h": 156.80024218490064,
+        "alpha": 0.08
+      },
+      "hex": "#1f7a4d0f",
+      "hexDark": "#33745014"
+    },
+    "borderPositive": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.47543846494935676,
+        "c": 0.11019916861754304,
+        "h": 156.80024218490064
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.6057829908610147,
+        "c": 0.08815933489403444,
+        "h": 156.80024218490064
+      },
+      "hex": "#0a6e42",
+      "hexDark": "#52926c"
+    },
+    "borderPositiveFaded": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.94,
+        "c": 0.02,
+        "h": 156.80024218490064
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.3,
+        "c": 0.008995850499391268,
+        "h": 156.80024218490064
+      },
+      "hex": "#e1efe6",
+      "hexDark": "#2a2f2c"
+    },
+    "foregroundPositive": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.52,
+        "c": 0.11019916861754304,
+        "h": 156.80024218490064
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.75,
+        "c": 0.09366929332491158,
+        "h": 156.80024218490064
+      },
+      "hex": "#217b4e",
+      "hexDark": "#7ac096"
+    },
+    "backgroundNeutral": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.46918286873005727,
+        "c": 0.016972484338224878,
+        "h": 84.58922416069103
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.5227325138276097,
+        "c": 0.013577987470579903,
+        "h": 84.58922416069103
+      },
+      "hex": "#5f5a50",
+      "hexDark": "#6d6961"
+    },
+    "backgroundNeutralFaded": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0,
+        "c": 0,
+        "h": 84.58922416069103,
+        "alpha": 0.03
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 1,
+        "c": 0.013577987470579903,
+        "h": 84.58922416069103,
+        "alpha": 0.04
+      },
+      "hex": "#00000008",
+      "hexDark": "#fffff50a"
+    },
+    "backgroundNeutralHighlighted": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.45510738266815554,
+        "c": 0.016972484338224878,
+        "h": 84.58922416069103
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.5513685629979531,
+        "c": 0.013577987470579903,
+        "h": 84.58922416069103
+      },
+      "hex": "#5b564c",
+      "hexDark": "#767169"
+    },
+    "backgroundNeutralHighlightedFaded": {
+      "oklch": {
+        "l": 0,
+        "c": 0,
+        "h": 0,
+        "alpha": 0.03
+      },
+      "oklchDark": {
+        "l": 1,
+        "c": 0,
+        "h": 0,
+        "alpha": 0.05
+      },
+      "hex": "#00000008",
+      "hexDark": "#ffffff0d"
+    },
+    "borderNeutral": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0,
+        "c": 0.016972484338224878,
+        "h": 84.58922416069103,
+        "alpha": 0.12
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 1,
+        "c": 0.013577987470579903,
+        "h": 84.58922416069103,
+        "alpha": 0.12
+      },
+      "hex": "#0000001f",
+      "hexDark": "#fffff51f"
+    },
+    "borderNeutralFaded": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0,
+        "c": 0,
+        "h": 84.58922416069103,
+        "alpha": 0.08
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 1,
+        "c": 0.013577987470579903,
+        "h": 84.58922416069103,
+        "alpha": 0.08
+      },
+      "hex": "#00000014",
+      "hexDark": "#fffff514"
+    },
+    "foregroundNeutral": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.24,
+        "c": 0.016972484338224878,
+        "h": 84.58922416069103
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.96,
+        "c": 0.013577987470579903,
+        "h": 84.58922416069103
+      },
+      "hex": "#231f16",
+      "hexDark": "#f6f1e8"
+    },
+    "foregroundNeutralFaded": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.54,
+        "c": 0.016972484338224878,
+        "h": 84.58922416069103
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.74,
+        "c": 0.013577987470579903,
+        "h": 84.58922416069103
+      },
+      "hex": "#736e64",
+      "hexDark": "#afaaa1"
+    },
+    "backgroundDisabled": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.95,
+        "c": 0,
+        "h": 84.58922416069103
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.28,
+        "c": 0,
+        "h": 84.58922416069103
+      },
+      "hex": "#eeeeee",
+      "hexDark": "#292929"
+    },
+    "backgroundDisabledFaded": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.98,
+        "c": 0,
+        "h": 84.58922416069103
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.225,
+        "c": 0,
+        "h": 84.58922416069103
+      },
+      "hex": "#f8f8f8",
+      "hexDark": "#1c1c1c"
+    },
+    "borderDisabled": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0,
+        "c": 0,
+        "h": 84.58922416069103,
+        "alpha": 0.06
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 1,
+        "c": 0,
+        "h": 84.58922416069103,
+        "alpha": 0.06
+      },
+      "hex": "#0000000f",
+      "hexDark": "#ffffff0f"
+    },
+    "foregroundDisabled": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.65,
+        "c": 0,
+        "h": 84.58922416069103
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.45,
+        "c": 0,
+        "h": 84.58922416069103
+      },
+      "hex": "#8f8f8f",
+      "hexDark": "#555555"
+    },
+    "backgroundElevationBase": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 1,
+        "c": 0,
+        "h": 84.58922416069103
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.2,
+        "c": 0,
+        "h": 84.58922416069103
+      },
+      "hex": "#ffffff",
+      "hexDark": "#161616"
+    },
+    "backgroundElevationRaised": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 1,
+        "c": 0,
+        "h": 84.58922416069103
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.215,
+        "c": 0,
+        "h": 84.58922416069103
+      },
+      "hex": "#ffffff",
+      "hexDark": "#191919"
+    },
+    "backgroundElevationOverlay": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 1,
+        "c": 0,
+        "h": 84.58922416069103
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.23,
+        "c": 0,
+        "h": 84.58922416069103
+      },
+      "hex": "#ffffff",
+      "hexDark": "#1d1d1d"
+    },
+    "backgroundPage": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 1,
+        "c": 0,
+        "h": 84.58922416069103
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.16,
+        "c": 0,
+        "h": 84.58922416069103
+      },
+      "hex": "#ffffff",
+      "hexDark": "#0d0d0d"
+    },
+    "backgroundPageFaded": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.98,
+        "c": 0,
+        "h": 84.58922416069103
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 0.18,
+        "c": 0,
+        "h": 84.58922416069103
+      },
+      "hex": "#f8f8f8",
+      "hexDark": "#121212"
+    },
+    "brand": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0.4313355716332551,
+        "c": 0.12124846636801723,
+        "h": 256.7664576858007
+      },
+      "hex": "#1d4f91"
+    },
+    "white": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 1.0000000000000002,
+        "c": 0
+      },
+      "hex": "#ffffff"
+    },
+    "black": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0,
+        "c": 0
+      },
+      "hex": "#000000"
+    },
+    "onBackgroundPrimary": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 1.0000000000000002,
+        "c": 0
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 1.0000000000000002,
+        "c": 0
+      },
+      "hex": "#ffffff",
+      "hexDark": "#ffffff"
+    },
+    "onBackgroundCritical": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 1.0000000000000002,
+        "c": 0
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 1.0000000000000002,
+        "c": 0
+      },
+      "hex": "#ffffff",
+      "hexDark": "#ffffff"
+    },
+    "onBackgroundWarning": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 0,
+        "c": 0
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 1.0000000000000002,
+        "c": 0
+      },
+      "hex": "#000000",
+      "hexDark": "#ffffff"
+    },
+    "onBackgroundPositive": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 1.0000000000000002,
+        "c": 0
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 1.0000000000000002,
+        "c": 0
+      },
+      "hex": "#ffffff",
+      "hexDark": "#ffffff"
+    },
+    "onBackgroundNeutral": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 1.0000000000000002,
+        "c": 0
+      },
+      "oklchDark": {
+        "mode": "oklch",
+        "l": 1.0000000000000002,
+        "c": 0
+      },
+      "hex": "#ffffff",
+      "hexDark": "#ffffff"
+    },
+    "onBrand": {
+      "oklch": {
+        "mode": "oklch",
+        "l": 1.0000000000000002,
+        "c": 0
+      },
+      "hex": "#ffffff"
+    }
+  },
+  "fontFamily": {
+    "headline": {
+      "family": "var(--font-display), var(--font-body), ui-sans-serif, sans-serif"
+    },
+    "title": {
+      "family": "var(--font-display), var(--font-body), ui-sans-serif, sans-serif"
+    },
+    "body": {
+      "family": "var(--font-body), ui-sans-serif, system-ui, sans-serif"
+    },
+    "monospace": {
+      "family": "Geist Mono, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace"
+    }
+  },
+  "fontWeight": {
+    "regular": {
+      "weight": 400
+    },
+    "medium": {
+      "weight": 500
+    },
+    "semibold": {
+      "weight": 600
+    },
+    "bold": {
+      "weight": 700
+    },
+    "extrabold": {
+      "weight": 800
+    },
+    "black": {
+      "weight": 900
+    }
+  },
+  "font": {
+    "headline1": {
+      "fontSize": {
+        "px": 80
+      },
+      "lineHeight": {
+        "px": 84
+      },
+      "fontWeightToken": "semibold",
+      "fontFamilyToken": "headline"
+    },
+    "headline2": {
+      "fontSize": {
+        "px": 64
+      },
+      "lineHeight": {
+        "px": 68
+      },
+      "fontWeightToken": "semibold",
+      "fontFamilyToken": "headline"
+    },
+    "headline3": {
+      "fontSize": {
+        "px": 48
+      },
+      "lineHeight": {
+        "px": 52
+      },
+      "fontWeightToken": "semibold",
+      "fontFamilyToken": "headline"
+    },
+    "featured1": {
+      "fontSize": {
+        "px": 40
+      },
+      "lineHeight": {
+        "px": 44
+      },
+      "fontFamilyToken": "title",
+      "fontWeightToken": "semibold"
+    },
+    "featured2": {
+      "fontSize": {
+        "px": 32
+      },
+      "lineHeight": {
+        "px": 36
+      },
+      "fontFamilyToken": "title",
+      "fontWeightToken": "semibold"
+    },
+    "featured3": {
+      "fontSize": {
+        "px": 28
+      },
+      "lineHeight": {
+        "px": 32
+      },
+      "fontFamilyToken": "title",
+      "fontWeightToken": "semibold"
+    },
+    "featured4": {
+      "fontSize": {
+        "px": 24
+      },
+      "lineHeight": {
+        "px": 32
+      },
+      "fontFamilyToken": "title",
+      "fontWeightToken": "semibold"
+    },
+    "featured5": {
+      "fontSize": {
+        "px": 20
+      },
+      "lineHeight": {
+        "px": 28
+      },
+      "fontFamilyToken": "title",
+      "fontWeightToken": "semibold"
+    },
+    "featured6": {
+      "fontSize": {
+        "px": 18
+      },
+      "lineHeight": {
+        "px": 24
+      },
+      "fontFamilyToken": "title",
+      "fontWeightToken": "semibold"
+    },
+    "body1": {
+      "fontSize": {
+        "px": 16
+      },
+      "lineHeight": {
+        "px": 24
+      },
+      "fontFamilyToken": "body",
+      "fontWeightToken": "regular"
+    },
+    "body2": {
+      "fontSize": {
+        "px": 14
+      },
+      "lineHeight": {
+        "px": 20
+      },
+      "fontFamilyToken": "body",
+      "fontWeightToken": "regular"
+    },
+    "caption1": {
+      "fontSize": {
+        "px": 12
+      },
+      "lineHeight": {
+        "px": 16
+      },
+      "fontFamilyToken": "body",
+      "fontWeightToken": "regular"
+    },
+    "caption2": {
+      "fontSize": {
+        "px": 10
+      },
+      "lineHeight": {
+        "px": 12
+      },
+      "fontFamilyToken": "body",
+      "fontWeightToken": "regular"
+    }
+  },
+  "unit": {
+    "base": {
+      "px": 4
+    },
+    "x1": {
+      "px": 4
+    },
+    "x2": {
+      "px": 8
+    },
+    "x3": {
+      "px": 12
+    },
+    "x4": {
+      "px": 16
+    },
+    "x5": {
+      "px": 20
+    },
+    "x6": {
+      "px": 24
+    },
+    "x7": {
+      "px": 28
+    },
+    "x8": {
+      "px": 32
+    },
+    "x9": {
+      "px": 36
+    },
+    "x10": {
+      "px": 40
+    },
+    "x0-5": {
+      "px": 2
+    },
+    "x1-5": {
+      "px": 6
+    }
+  },
+  "radius": {
+    "small": {
+      "px": 3
+    },
+    "medium": {
+      "px": 5
+    },
+    "large": {
+      "px": 8
+    }
+  },
+  "duration": {
+    "rapid": {
+      "ms": 100
+    },
+    "fast": {
+      "ms": 150
+    },
+    "medium": {
+      "ms": 250
+    },
+    "slow": {
+      "ms": 400
+    }
+  },
+  "easing": {
+    "standard": {
+      "x1": 0.2,
+      "y1": 0,
+      "x2": 0,
+      "y2": 1
+    },
+    "accelerate": {
+      "x1": 0.4,
+      "y1": 0,
+      "x2": 1,
+      "y2": 1
+    },
+    "decelerate": {
+      "x1": 0,
+      "y1": 0,
+      "x2": 0.2,
+      "y2": 1
+    }
+  },
+  "shadow": {
+    "outline": {
+      "parts": [
+        {
+          "offsetX": 0,
+          "offsetY": 1,
+          "blurRadius": 2,
+          "spreadRadius": -0.5,
+          "colorToken": "black",
+          "opacity": 0.06
+        },
+        {
+          "offsetX": 0,
+          "offsetY": 2,
+          "blurRadius": 3,
+          "spreadRadius": -1,
+          "colorToken": "black",
+          "opacity": 0.06
+        }
+      ],
+      "dark": {
+        "parts": [
+          {
+            "offsetX": 0,
+            "offsetY": -1,
+            "blurRadius": 2,
+            "spreadRadius": -0.5,
+            "colorToken": "white",
+            "opacity": 0.06
+          },
+          {
+            "offsetX": 0,
+            "offsetY": -1,
+            "blurRadius": 3,
+            "spreadRadius": -1,
+            "colorToken": "white",
+            "opacity": 0.05
+          }
+        ]
+      }
+    },
+    "outlineIntense": {
+      "parts": [
+        {
+          "offsetX": 0,
+          "offsetY": 1,
+          "blurRadius": 2,
+          "spreadRadius": -0.5,
+          "colorToken": "black",
+          "opacity": 0.12
+        },
+        {
+          "offsetX": 0,
+          "offsetY": 2,
+          "blurRadius": 3,
+          "spreadRadius": -1,
+          "colorToken": "black",
+          "opacity": 0.12
+        }
+      ],
+      "dark": {
+        "parts": [
+          {
+            "offsetX": 0,
+            "offsetY": -1,
+            "blurRadius": 2,
+            "spreadRadius": -0.5,
+            "colorToken": "white",
+            "opacity": 0.12
+          },
+          {
+            "offsetX": 0,
+            "offsetY": -1,
+            "blurRadius": 3,
+            "spreadRadius": -1,
+            "colorToken": "white",
+            "opacity": 0.1
+          }
+        ]
+      }
+    },
+    "raised": {
+      "parts": [
+        {
+          "offsetX": 0,
+          "offsetY": 8,
+          "blurRadius": 12,
+          "spreadRadius": -4,
+          "colorToken": "black",
+          "opacity": 0.08
+        },
+        {
+          "offsetX": 0,
+          "offsetY": 1,
+          "blurRadius": 2,
+          "spreadRadius": 0,
+          "colorToken": "black",
+          "opacity": 0.1
+        }
+      ],
+      "dark": {
+        "parts": [
+          {
+            "offsetX": 0,
+            "offsetY": 8,
+            "blurRadius": 12,
+            "spreadRadius": -4,
+            "colorToken": "black",
+            "opacity": 0.08
+          },
+          {
+            "offsetX": 0,
+            "offsetY": -1.5,
+            "blurRadius": 2,
+            "spreadRadius": -1,
+            "colorToken": "white",
+            "opacity": 0.1
+          }
+        ]
+      }
+    },
+    "raisedIntense": {
+      "parts": [
+        {
+          "offsetX": 0,
+          "offsetY": 8,
+          "blurRadius": 12,
+          "spreadRadius": -4,
+          "colorToken": "black",
+          "opacity": 0.16
+        },
+        {
+          "offsetX": 0,
+          "offsetY": 1,
+          "blurRadius": 2,
+          "spreadRadius": 0,
+          "colorToken": "black",
+          "opacity": 0.2
+        }
+      ],
+      "dark": {
+        "parts": [
+          {
+            "offsetX": 0,
+            "offsetY": 8,
+            "blurRadius": 12,
+            "spreadRadius": -4,
+            "colorToken": "black",
+            "opacity": 0.16
+          },
+          {
+            "offsetX": 0,
+            "offsetY": -1.5,
+            "blurRadius": 2,
+            "spreadRadius": -1,
+            "colorToken": "white",
+            "opacity": 0.2
+          }
+        ]
+      }
+    },
+    "overlay": {
+      "parts": [
+        {
+          "offsetX": 0,
+          "offsetY": 16,
+          "blurRadius": 24,
+          "spreadRadius": -4,
+          "colorToken": "black",
+          "opacity": 0.06
+        },
+        {
+          "offsetX": 0,
+          "offsetY": 8,
+          "blurRadius": 12,
+          "spreadRadius": -4,
+          "colorToken": "black",
+          "opacity": 0.06
+        },
+        {
+          "offsetX": 0,
+          "offsetY": 4,
+          "blurRadius": 6,
+          "spreadRadius": -2,
+          "colorToken": "black",
+          "opacity": 0.06
+        }
+      ],
+      "dark": {
+        "parts": [
+          {
+            "offsetX": 0,
+            "offsetY": 16,
+            "blurRadius": 24,
+            "spreadRadius": -4,
+            "colorToken": "black",
+            "opacity": 0.06
+          },
+          {
+            "offsetX": 0,
+            "offsetY": 8,
+            "blurRadius": 12,
+            "spreadRadius": -4,
+            "colorToken": "black",
+            "opacity": 0.06
+          },
+          {
+            "offsetX": 0,
+            "offsetY": 8,
+            "blurRadius": 6,
+            "spreadRadius": -4,
+            "colorToken": "black",
+            "opacity": 0.06
+          }
+        ]
+      }
+    },
+    "overlayIntense": {
+      "parts": [
+        {
+          "offsetX": 0,
+          "offsetY": 16,
+          "blurRadius": 24,
+          "spreadRadius": -4,
+          "colorToken": "black",
+          "opacity": 0.12
+        },
+        {
+          "offsetX": 0,
+          "offsetY": 8,
+          "blurRadius": 12,
+          "spreadRadius": -4,
+          "colorToken": "black",
+          "opacity": 0.12
+        },
+        {
+          "offsetX": 0,
+          "offsetY": 4,
+          "blurRadius": 6,
+          "spreadRadius": -2,
+          "colorToken": "black",
+          "opacity": 0.12
+        }
+      ],
+      "dark": {
+        "parts": [
+          {
+            "offsetX": 0,
+            "offsetY": 16,
+            "blurRadius": 24,
+            "spreadRadius": -4,
+            "colorToken": "black",
+            "opacity": 0.12
+          },
+          {
+            "offsetX": 0,
+            "offsetY": 8,
+            "blurRadius": 12,
+            "spreadRadius": -4,
+            "colorToken": "black",
+            "opacity": 0.12
+          },
+          {
+            "offsetX": 0,
+            "offsetY": 8,
+            "blurRadius": 6,
+            "spreadRadius": -4,
+            "colorToken": "black",
+            "opacity": 0.12
+          }
+        ]
+      }
+    }
+  },
+  "viewport": {
+    "m": {
+      "minPx": 660
+    },
+    "l": {
+      "minPx": 900
+    },
+    "xl": {
+      "minPx": 1280
+    },
+    "s": {
+      "maxPx": 659
+    }
+  },
+  "zIndex": {
+    "relative": {
+      "level": 10
+    },
+    "absolute": {
+      "level": 100
+    },
+    "fixed": {
+      "level": 200
+    }
+  }
+}
